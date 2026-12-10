@@ -1,0 +1,12 @@
+{
+	"nofogbymrsocks.screen.title": "Fog Settings",
+	"nofogbymrsocks.screen.all_on": "All on",
+	"nofogbymrsocks.screen.all_off": "All off",
+	"nofogbymrsocks.fog.render_distance": "Render distance fog",
+	"nofogbymrsocks.fog.atmosphere": "Atmosphere fog",
+	"nofogbymrsocks.fog.water": "Water fog",
+	"nofogbymrsocks.fog.lava": "Lava fog",
+	"nofogbymrsocks.fog.powder_snow": "Powder snow fog",
+	"nofogbymrsocks.fog.blindness": "Blindness fog",
+	"nofogbymrsocks.fog.darkness": "Darkness fog"
+}
